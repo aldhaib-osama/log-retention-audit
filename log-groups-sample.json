@@ -1,0 +1,23 @@
+{
+  "logGroups": [
+    {
+      "logGroupName": "/aws/lambda/checkout-api",
+      "retentionInDays": 30,
+      "kmsKeyId": "arn:aws:kms:eu-west-1:123456789012:key/11111111-2222-3333-4444-555555555555",
+      "tags": {"owner": "platform", "env": "prod"},
+      "lastEventTimestamp": 1796800000000
+    },
+    {
+      "logGroupName": "/aws/lambda/reports-nightly",
+      "kmsKeyId": null,
+      "tags": {},
+      "lastEventTimestamp": 1796800000000
+    },
+    {
+      "logGroupName": "/aws/ecs/legacy-batch",
+      "retentionInDays": 3653,
+      "tags": {"owner": "data"},
+      "lastEventTimestamp": 1735689600000
+    }
+  ]
+}
